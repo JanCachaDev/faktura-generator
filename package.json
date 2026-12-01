@@ -37,7 +37,7 @@
   },
   "trustedDependencies": ["puppeteer"],
   "dependencies": {
-    "puppeteer": "^25.18.1",
+    "puppeteer": "^25.19.0",
     "qrcode": "^1.5.4"
   },
   "devDependencies": {
